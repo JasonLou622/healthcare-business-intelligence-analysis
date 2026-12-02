@@ -1,0 +1,20 @@
+# Python encironment and cache
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Raw downloaded source data
+data/raw/*
+
+# Ignore temporary/intermediate analysis outputs by default
+data/processed/*
+outputs/*
+dashboard/*.xlsx
+screenshots/*.png
+
+# Ignore jupyter notebook files
+.virtual_documents

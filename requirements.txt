@@ -1,0 +1,6 @@
+# Add notebook packages to requirements.txt
+pandas>=2.2
+matplotlib>=3.8
+XlsxWriter>=3.2
+jupyterlab
+ipykernel
